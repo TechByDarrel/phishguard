@@ -1,0 +1,41 @@
+export const BRANDS = [
+  { name: "PayPal", domains: ["paypal.com", "paypal.co.uk"] },
+  {
+    name: "Google",
+    domains: ["google.com", "google.co.uk", "google.com.ng", "googlemail.com"],
+  },
+  { name: "Amazon", domains: ["amazon.com", "amazon.co.uk"] },
+  { name: "Apple", domains: ["apple.com", "icloud.com"] },
+  {
+    name: "Microsoft",
+    domains: ["microsoft.com", "microsoftonline.com", "live.com", "outlook.com"],
+  },
+  { name: "Facebook", domains: ["facebook.com"] },
+  { name: "Instagram", domains: ["instagram.com"] },
+  { name: "Netflix", domains: ["netflix.com"] },
+  { name: "Binance", domains: ["binance.com"] },
+  { name: "Paystack", domains: ["paystack.com"] },
+  { name: "Flutterwave", domains: ["flutterwave.com"] },
+  { name: "Opay", domains: ["opayweb.com"] },
+  { name: "GTBank", domains: ["gtbank.com"] },
+  { name: "FirstBank", domains: ["firstbanknigeria.com"] },
+  { name: "Access Bank", domains: ["accessbankplc.com"] },
+] satisfies { name: string; domains: string[] }[];
+
+export const ALLOWLIST = [
+  "googlemail.com",
+  "google.com",
+  "google.co.uk",
+  "google.com.ng",
+  "amazon.com",
+  "amazon.co.uk",
+  "paypal.com",
+  "paypal.co.uk",
+  "microsoftonline.com",
+  "live.com",
+  "outlook.com",
+  "apple.com",
+  "icloud.com",
+  "facebook.com",
+  "instagram.com",
+] as const;
